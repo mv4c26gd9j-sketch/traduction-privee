@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Prototype privé de traduction — interface locale, sans compte ni publicité.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <title>Traduction privée</title>
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="brand-mark">⇄</div>
+      <div><p class="eyebrow">ASSISTANT DE CONVERSATION</p><h1>Traduction privée</h1></div>
+      <span class="lock" aria-label="Confidentialité">🔒</span>
+    </header>
+
+    <section class="privacy">
+      <span class="dot"></span>
+      <div><strong>Confidentialité prioritaire</strong><small>Aucun compte · aucune publicité · aucun historique audio</small></div>
+    </section>
+
+    <nav class="tabs" aria-label="Mode de traduction">
+      <button class="tab active" data-mode="conversation">Conversation</button>
+      <button class="tab" data-mode="bouton">Avec bouton</button>
+    </nav>
+
+    <section class="language-card">
+      <div class="language">
+        <label for="source">Je parle</label>
+        <select id="source">
+          <option value="fr">🇫🇷 Français</option>
+          <option value="pt-PT">🇵🇹 Portugais (Portugal)</option>
+          <option value="es">🇪🇸 Espagnol</option>
+          <option value="en">🇬🇧 Anglais</option>
+        </select>
+      </div>
+      <button id="swap" class="swap" aria-label="Inverser les langues">⇄</button>
+      <div class="language">
+        <label for="target">Traduire en</label>
+        <select id="target">
+          <option value="pt-PT">🇵🇹 Portugais (Portugal)</option>
+          <option value="fr">🇫🇷 Français</option>
+          <option value="es">🇪🇸 Espagnol</option>
+          <option value="en">🇬🇧 Anglais</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="talk">
+      <div class="talk-icon">🎙️</div>
+      <h2 id="mode-title">Conversation à deux</h2>
+      <p id="mode-help">Le mode conversation permettra aux deux personnes de parler à tour de rôle.</p>
+      <button class="mic-button" id="mic" disabled>
+        <span>🎤</span><strong>Micro bientôt disponible</strong>
+      </button>
+      <small class="note">Le microphone restera désactivé tant que le traitement vocal 100 % local n'aura pas été intégré et vérifié.</small>
+    </section>
+
+    <section class="result">
+      <div class="result-head"><strong>Traduction</strong><span>APERÇU</span></div>
+      <p id="result-text">La traduction apparaîtra ici.</p>
+      <button class="listen" disabled>🔊 Écouter la traduction — bientôt disponible</button>
+    </section>
+
+    <footer>
+      <span>Prototype 0.1</span><span>Traitement vocal local à intégrer</span>
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
